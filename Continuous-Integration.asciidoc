@@ -42,6 +42,4 @@ TIP: use organization level secrets. If your repository lives under https://gith
 = Use CI
 
 https://github.com/FNNDSC/python-chrisapp-template[python-chrisapp-template] provides the file
-https://github.com/FNNDSC/python-chrisapp-template/blob/main/.github/workflows/ci.yml[`.github/workflows/ci.yml`] which defines the instructions for _Github Actions_. It is important to read and understand this file before using CI. Hence, CI is disabled by default. To enable CI, edit the file `.github/workflows/ci.yml`.
-
-If you choose to use `bootstrap.sh`, set `ENABLE_CI=yes` to enable CI.
+https://github.com/FNNDSC/python-chrisapp-template/blob/main/.github/workflows/ci.yml[`.github/workflows/ci.yml`] which defines the instructions for _Github Actions_. It is important to read and understand this file before using CI.
